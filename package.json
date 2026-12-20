@@ -13,12 +13,12 @@
     "react-native-web": "^0.21.4"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/react": "~19.2.4",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "eslint-config-expo": "57.0.2",
     "eslint-import-resolver-typescript": "4.4.6",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "typescript": "~6.0.3"
   },
   "scripts": {
